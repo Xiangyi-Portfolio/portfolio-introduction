@@ -1,5 +1,5 @@
 
-# Xiangyi Chen
+# Xiangyi Faure Chen Chen
 
 ### Business Analytics | Business Analysis | Data-Driven Decision Making
 
